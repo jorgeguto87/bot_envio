@@ -2,7 +2,9 @@ const qrcode = require('qrcode-terminal');
 const { Client, LocalAuth } = require('whatsapp-web.js');
 const { GoogleSpreadsheet } = require('google-spreadsheet');
 const { JWT } = require('google-auth-library');
-const creds = require('./credenciais.json');
+//const creds = require('./credenciais.json');
+const creds = JSON.parse(process.env.CREDENCIAIS_JSON);
+
 
 const SHEET_ID = '11oEVQpVFjmrjn5vKHRVLJGdJNBSx9ru1SCHFqnmDxXE';
 
