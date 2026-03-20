@@ -209,7 +209,7 @@ function iniciarAgendamento(client) {
     global.domingoLogado = false;
 
     // 🚀 Executa às 11h APENAS UMA VEZ
-    if (hora === 12 && !global.executadoHoje && !emExecucao) {
+    if (hora === 9 && !global.executadoHoje && !emExecucao) {
       global.executadoHoje = true;
       emExecucao = true;
 
@@ -223,7 +223,7 @@ function iniciarAgendamento(client) {
     }
 
     // 🔄 Reset fora do horário
-    if (hora !== 12) {
+    if (hora !== 9) {
       global.executadoHoje = false;
     }
 
